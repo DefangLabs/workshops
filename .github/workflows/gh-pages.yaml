@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Move to build directory
         run: cp -r present build && rm -rf build/workshops && cp -r ./workshops build/workshops
       - name: Setup Pages
