@@ -24,7 +24,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Move to build directory
-        run: cp -r present build && rm -rf build/workshops && cp -r ./workshops build/workshops
+        run: cp -R present build && rm -rf build/workshops && cp -R ./workshops build/workshops
       - name: Setup Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Upload artifact
